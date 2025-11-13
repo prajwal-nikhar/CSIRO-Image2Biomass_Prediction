@@ -44,7 +44,7 @@ $$
 ---
 
 ### **📘 Terms**
-- \( y_j \): ground-truth value for data point \( j \)  
-- \( \hat{y}_j \): model prediction for data point \( j \)  
-- \( w_j \): per-row weight based on target type  
-- \( \bar{y}_w \): global weighted mean of all ground-truth values  
+- \( y\_j \): ground-truth value for data point \( j \)  
+- \( hat\{y\}\_j \): model prediction for data point \( j \)  
+- \( w\_j \): per-row weight based on target type  
+- \( bar\{y\}\_w \): global weighted mean of all ground-truth values  
