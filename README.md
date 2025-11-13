@@ -3,10 +3,15 @@ The model performance is evaluated using a globally weighted coefficient of dete
 Each row is weighted according to its target type using the following weights:
 
 Dry_Green_g: 0.1
+
 Dry_Dead_g: 0.1
+
 Dry_Clover_g: 0.1
+
 GDM_g: 0.2
+
 Dry_Total_g: 0.5
+
 This means that instead of calculating R² separately for each target and then averaging, a single weighted R² is computed using all rows combined, with the above per-row weights applied.
 
 ## 📌 R² Calculation (Weighted)
